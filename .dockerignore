@@ -1,0 +1,16 @@
+venv/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.spec
+database/*.db
+uploads/*.pdf
+uploads/*.png
+uploads/*.jpg
+uploads/*.jpeg
+reports/*.pdf
+reports/*.xlsx
+reports/*.json
+.railway/

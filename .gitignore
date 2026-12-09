@@ -1,0 +1,13 @@
+venv/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+database/*.db
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+.railway/
+.netlify/
